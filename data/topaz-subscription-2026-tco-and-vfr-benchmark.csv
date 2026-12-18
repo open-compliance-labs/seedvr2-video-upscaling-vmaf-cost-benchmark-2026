@@ -1,0 +1,4 @@
+workflow,annual_software_usd,local_gpu_required_usd,vfr_timing_risk,face_plastic_artifact_risk,cloud_batch_4k,source_reference
+Topaz Video AI (2026 Subscription Only),299,1500,High local OOM on 8-16GB VRAM,Medium (requires manual model tuning),No (local render lockup),Reddit r/TopazLabs 2026 mandatory subscription backlash (no perpetual license)
+Local ComfyUI + SeedVR2 Open Source,0,1800,High (VFR/tile OOM crashes),Low when tuned,No,Requires 16-24GB NVIDIA VRAM and manual dependency upkeep
+SeedVR2 Cloud Pay-Once / Studio Queue,39-499,0,Auto VFR preflight + retry protection,Low (diffusion detail preservation),Yes,Zero GPU crash cloud 4K restoration & Kling/Runway UGC upscaling (https://seedvr2.net/compare/topaz-video-ai-pricing)
